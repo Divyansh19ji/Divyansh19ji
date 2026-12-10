@@ -70,12 +70,13 @@ I’m open to collaborating on local AI, open-source security tools, and hackath
 ## GitHub stats
 
 <p align="center">
-  <a href="https://github.com/Divyansh19ji?tab=overview">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Divyansh19ji&amp;theme=github_dark&amp;bg_color=142A2A&amp;title_color=95F4BC&amp;text_color=C7EBDD&amp;border_color=497363&amp;icon_color=95F4BC">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Divyansh19ji&amp;theme=github&amp;bg_color=F1FAF5&amp;title_color=18513C&amp;text_color=29483F&amp;border_color=B5D3C4&amp;icon_color=287253" width="340" alt="GitHub activity summary with stars, commits, pull requests, and issues">
-    </picture>
-  </a>
+  <a href="https://github.com/Divyansh19ji#js-contribution-activity"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2Fusers%2FDivyansh19ji%2Fcontributions&amp;search=%28%5B%5Cd%2C%5D%2B%29%5Cs%2Bcontributions%3F%5Cs%2Bin%5Cs%2Bthe%5Cs%2Blast%5Cs%2Byear&amp;replace=%241&amp;label=Contributions%20%28past%20year%29&amp;style=flat-square&amp;logo=github&amp;labelColor=142A2A&amp;color=287253" alt="GitHub contributions in the past year"></a>
+  <a href="https://github.com/Divyansh19ji?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDivyansh19ji&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;labelColor=142A2A&amp;color=287253" alt="Public repositories"></a>
+  <a href="https://github.com/Divyansh19ji?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/Divyansh19ji?label=Stars%20earned&amp;style=flat-square&amp;logo=github&amp;labelColor=142A2A&amp;color=287253" alt="Stars earned across public repositories"></a>
+  <a href="https://github.com/Divyansh19ji?tab=followers"><img src="https://img.shields.io/github/followers/Divyansh19ji?label=Followers&amp;style=flat-square&amp;logo=github&amp;labelColor=142A2A&amp;color=287253" alt="GitHub followers"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Divyansh19ji?tab=repositories">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Divyansh19ji&amp;theme=github_dark&amp;bg_color=142A2A&amp;title_color=95F4BC&amp;text_color=C7EBDD&amp;border_color=497363&amp;icon_color=95F4BC">
