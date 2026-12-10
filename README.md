@@ -67,10 +67,19 @@ I work with Python, C, Rust, JavaScript, NumPy, pandas, Pathway, Docker, and Lin
 
 I’m open to collaborating on local AI, open-source security tools, and hackathon projects.
 
-## GitHub contributions
+## GitHub stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Divyansh19ji/Divyansh19ji/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Divyansh19ji/Divyansh19ji/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake moving through my GitHub contribution grid" src="https://raw.githubusercontent.com/Divyansh19ji/Divyansh19ji/output/github-contribution-grid-snake.svg" width="880">
-</picture>
+<p align="center">
+  <a href="https://github.com/Divyansh19ji?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Divyansh19ji&amp;theme=github_dark&amp;bg_color=142A2A&amp;title_color=95F4BC&amp;text_color=C7EBDD&amp;border_color=497363&amp;icon_color=95F4BC">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Divyansh19ji&amp;theme=github&amp;bg_color=F1FAF5&amp;title_color=18513C&amp;text_color=29483F&amp;border_color=B5D3C4&amp;icon_color=287253" width="340" alt="GitHub activity summary with stars, commits, pull requests, and issues">
+    </picture>
+  </a>
+  <a href="https://github.com/Divyansh19ji?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Divyansh19ji&amp;theme=github_dark&amp;bg_color=142A2A&amp;title_color=95F4BC&amp;text_color=C7EBDD&amp;border_color=497363&amp;icon_color=95F4BC">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Divyansh19ji&amp;theme=github&amp;bg_color=F1FAF5&amp;title_color=18513C&amp;text_color=29483F&amp;border_color=B5D3C4&amp;icon_color=287253" width="340" alt="Most common languages across my repositories">
+    </picture>
+  </a>
+</p>
